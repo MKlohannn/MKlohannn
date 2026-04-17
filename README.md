@@ -1,6 +1,6 @@
 ### Maike Lohan
 
-**`Desenvolvedora FullStack`**
+**`Desenvolvedor FullStack`**
 
 Me chamo Maike, sou natural de Belém/PA. Concluí o ensino médio no Lauro Sodré, cursando Ciência da Computação na faculdade Unama.
 
